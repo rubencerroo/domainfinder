@@ -1,0 +1,4 @@
+cache/
+*.txt
+_GITHUB_ESTADO.md
+__pycache__/
